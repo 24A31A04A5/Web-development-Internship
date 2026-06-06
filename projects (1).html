@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects by Kishore Sai Chintala — Quantum OTP, AI Study Agent, BugTriage, Post Office PC History Tool, and more." />
+  <meta name="author" content="Kishore Sai Chintala" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Projects — Kishore Sai Chintala" />
+  <meta property="og:description" content="Quantum cryptography, AI agents, hackathon submissions, and offline tools. Real projects by a real ECE student-builder." />
+  <meta property="og:type" content="website" />
+  <title>Projects — Kishore Sai Chintala</title>
+  <link rel="canonical" href="https://kishoresai.dev/projects.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Kishore Sai Chintala — Home">
+        <span aria-hidden="true">KSC</span>
+      </a>
+      <button
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Open navigation menu"
+      >
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="projects-heading">
+      <div class="page-hero-inner">
+        <p class="page-label" aria-hidden="true">— what I've built</p>
+        <h1 id="projects-heading">Projects</h1>
+        <p class="page-intro">Real things shipped for real purposes.</p>
+      </div>
+    </section>
+
+    <!-- FILTER (accessible) -->
+    <section aria-labelledby="filter-heading">
+      <div class="filter-bar">
+        <h2 id="filter-heading" class="sr-only">Filter projects by category</h2>
+        <div role="group" aria-label="Project category filters">
+          <button class="filter-btn active" aria-pressed="true" data-filter="all">All</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="ai">AI / ML</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="quantum">Quantum</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="web">Web</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="tools">Tools</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS LIST -->
+    <section aria-labelledby="proj-list-heading" aria-live="polite" aria-atomic="false">
+      <h2 id="proj-list-heading" class="sr-only">All projects</h2>
+
+      <ol class="full-project-list" role="list" aria-label="Full project list" id="project-grid">
+
+        <!-- Quantum OTP -->
+        <li class="full-card" id="quantum-otp" data-category="quantum" aria-labelledby="fproj1-title">
+          <article>
+            <header>
+              <div class="full-card-meta">
+                <span class="proj-num" aria-hidden="true">01</span>
+                <time datetime="2026-04">April 2026</time>
+              </div>
+              <h3 id="fproj1-title">Quantum Secured OTP System</h3>
+              <div class="tag-row" role="list" aria-label="Project tags">
+                <span role="listitem" class="tag tag-quantum">Quantum</span>
+                <span role="listitem" class="tag tag-ai">Python</span>
+                <span role="listitem" class="tag">React</span>
+              </div>
+            </header>
+            <div class="full-card-body">
+              <p>
+                Full implementation of the BB84 Quantum Key Distribution protocol. A Python/FastAPI
+                backend runs Qiskit circuits to simulate photon polarization and eavesdropping
+                detection. The React frontend uses a cyberpunk aesthetic with live circuit visualization.
+              </p>
+              <p>
+                Submitted as an academic project for World Quantum Day 2026 at Pragati Engineering
+                College's ECE department.
+              </p>
+              <ul aria-label="Key technical features">
+                <li>BB84 QKD protocol with eavesdropping detection</li>
+                <li>Qiskit quantum circuit simulation</li>
+                <li>FastAPI REST backend</li>
+                <li>Cyberpunk React UI with live circuit visualization</li>
+              </ul>
+            </div>
+            <footer class="full-card-footer">
+              <a href="https://github.com/24A31A04A5" class="proj-link" target="_blank" rel="noopener noreferrer" aria-label="View Quantum OTP source on GitHub (opens in new tab)">GitHub ↗</a>
+            </footer>
+          </article>
+        </li>
+
+        <!-- AI Study Agent -->
+        <li class="full-card" id="ai-study" data-category="ai" aria-labelledby="fproj2-title">
+          <article>
+            <header>
+              <div class="full-card-meta">
+                <span class="proj-num" aria-hidden="true">02</span>
+                <time datetime="2026-03">March 2026</time>
+              </div>
+              <h3 id="fproj2-title">AI Study Agent</h3>
+              <div class="tag-row" role="list" aria-label="Project tags">
+                <span role="listitem" class="tag tag-ai">AI</span>
+                <span role="listitem" class="tag">Node.js</span>
+                <span role="listitem" class="tag">Auth0</span>
+              </div>
+            </header>
+            <div class="full-card-body">
+              <p>
+                Hackathon project for the Auth0 for AI Agents challenge. A conversational study
+                assistant powered by Llama 3.3-70B via Groq API, with per-session conversation
+                memory and Auth0 authentication.
+              </p>
+              <ul aria-label="Key technical features">
+                <li>Llama 3.3-70B via Groq API for real AI responses</li>
+                <li>Auth0 authentication with PKCE flow</li>
+                <li>Per-session conversation memory</li>
+                <li>Node.js/Express backend on Render, HTML/CSS/JS frontend on Vercel</li>
+                <li>CORS configuration and Auth0 callback URL management</li>
+              </ul>
+            </div>
+            <footer class="full-card-footer">
+              <a href="https://github.com/24A31A04A5" class="proj-link" target="_blank" rel="noopener noreferrer" aria-label="View AI Study Agent source on GitHub (opens in new tab)">GitHub ↗</a>
+            </footer>
+          </article>
+        </li>
+
+        <!-- BugTriage -->
+        <li class="full-card" id="bugtriage" data-category="ai" aria-labelledby="fproj3-title">
+          <article>
+            <header>
+              <div class="full-card-meta">
+                <span class="proj-num" aria-hidden="true">03</span>
+                <time datetime="2025-11">November 2025</time>
+              </div>
+              <h3 id="fproj3-title">BugTriage OpenEnv</h3>
+              <div class="tag-row" role="list" aria-label="Project tags">
+                <span role="listitem" class="tag tag-ai">AI</span>
+                <span role="listitem" class="tag">FastAPI</span>
+                <span role="listitem" class="tag">Pydantic</span>
+              </div>
+            </header>
+            <div class="full-card-body">
+              <p>
+                Meta × PyTorch Hackathon (Scaler) submission. An open-environment simulating
+                three software engineering workflows: bug triage, security review, and backlog
+                prioritization. Deterministic graders with partial credit scoring.
+              </p>
+              <ul aria-label="Key technical features">
+                <li>Three-task simulation environment (triage, security, backlog)</li>
+                <li>Typed Pydantic models for structured I/O</li>
+                <li>Deterministic graders with partial credit</li>
+                <li>Deployed on Hugging Face Spaces</li>
+              </ul>
+            </div>
+            <footer class="full-card-footer">
+              <a href="https://github.com/24A31A04A5" class="proj-link" target="_blank" rel="noopener noreferrer" aria-label="View BugTriage source on GitHub (opens in new tab)">GitHub ↗</a>
+            </footer>
+          </article>
+        </li>
+
+        <!-- Post Office Tool -->
+        <li class="full-card" id="postoffice-tool" data-category="tools" aria-labelledby="fproj4-title">
+          <article>
+            <header>
+              <div class="full-card-meta">
+                <span class="proj-num" aria-hidden="true">04</span>
+                <time datetime="2025-08">August 2025</time>
+              </div>
+              <h3 id="fproj4-title">Desktop PC History Sheet — Post Office</h3>
+              <div class="tag-row" role="list" aria-label="Project tags">
+                <span role="listitem" class="tag tag-web">HTML</span>
+                <span role="listitem" class="tag">CSS</span>
+                <span role="listitem" class="tag tag-tools">Offline Tool</span>
+              </div>
+            </header>
+            <div class="full-card-body">
+              <p>
+                A fully standalone offline tool for Ramachandrapuram H.O. post office branch.
+                Tracks desktop PC hardware details with dark mode, drag-and-drop reordering,
+                and print/PDF compatibility. Shared via WhatsApp — zero server required.
+              </p>
+              <ul aria-label="Key technical features">
+                <li>CSS variables for full dark/light theme switching</li>
+                <li>Drag-and-drop row reordering</li>
+                <li>Print/PDF compatibility (Chrome border-collapse fix)</li>
+                <li>WCAG-accessible table markup</li>
+                <li>Zero external dependencies — single HTML file</li>
+              </ul>
+            </div>
+            <footer class="full-card-footer">
+              <span class="proj-note" aria-label="Deployment note">Internal use — shared via WhatsApp</span>
+            </footer>
+          </article>
+        </li>
+
+        <!-- Portfolio Website -->
+        <li class="full-card" id="portfolio-site" data-category="web" aria-labelledby="fproj5-title">
+          <article>
+            <header>
+              <div class="full-card-meta">
+                <span class="proj-num" aria-hidden="true">05</span>
+                <time datetime="2026-06">June 2026</time>
+              </div>
+              <h3 id="fproj5-title">This Portfolio</h3>
+              <div class="tag-row" role="list" aria-label="Project tags">
+                <span role="listitem" class="tag tag-web">Web</span>
+                <span role="listitem" class="tag">HTML5</span>
+                <span role="listitem" class="tag">WCAG 2.1</span>
+              </div>
+            </header>
+            <div class="full-card-body">
+              <p>
+                Multi-page portfolio built strictly to semantic HTML5 standards and WCAG 2.1 AA
+                accessibility guidelines. Designed for Lighthouse 100/100 on Accessibility and SEO.
+              </p>
+              <ul aria-label="Key technical features">
+                <li>Full semantic HTML5 (header, nav, main, section, article, aside, footer)</li>
+                <li>ARIA labels, roles, and live regions throughout</li>
+                <li>Skip navigation, focus management, keyboard-navigable forms</li>
+                <li>Structured data (JSON-LD) for SEO</li>
+                <li>Accessible contact form with inline error validation</li>
+              </ul>
+            </div>
+            <footer class="full-card-footer">
+              <a href="https://github.com/24A31A04A5" class="proj-link" target="_blank" rel="noopener noreferrer" aria-label="View portfolio source on GitHub (opens in new tab)">GitHub ↗</a>
+            </footer>
+          </article>
+        </li>
+
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-name">Kishore Sai Chintala</p>
+      <nav aria-label="Footer navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-social">
+        <a href="https://github.com/24A31A04A5" target="_blank" rel="noopener noreferrer" aria-label="Kishore's GitHub profile (opens in new tab)">GitHub ↗</a>
+      </div>
+      <p class="footer-copy">
+        <small>© <time datetime="2026">2026</time> Kishore Sai Chintala. Built with semantic HTML5.</small>
+      </p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
