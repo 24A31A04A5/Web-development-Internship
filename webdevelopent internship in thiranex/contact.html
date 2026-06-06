@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Kishore Sai Chintala — available for freelance, collaborations, and GATE-related discussions." />
+  <meta name="author" content="Kishore Sai Chintala" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Contact — Kishore Sai Chintala" />
+  <meta property="og:description" content="Available for freelance, collaborations, and GATE-related discussions." />
+  <meta property="og:type" content="website" />
+  <title>Contact — Kishore Sai Chintala</title>
+  <link rel="canonical" href="https://kishoresai.dev/contact.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Kishore Sai Chintala — Home">
+        <span aria-hidden="true">KSC</span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" aria-label="Toggle light/dark theme" id="theme-toggle">
+          <span class="icon-moon" aria-hidden="true">☾</span>
+          <span class="icon-sun"  aria-hidden="true">☀</span>
+        </button>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+          aria-label="Open navigation menu">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <nav id="primary-nav" aria-label="Primary navigation">
+          <ul role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="contact-heading">
+      <div class="page-hero-inner">
+        <p class="page-label" aria-hidden="true">— say hello</p>
+        <h1 id="contact-heading">Contact</h1>
+        <p class="page-intro">Available for freelance &amp; collaborations.</p>
+      </div>
+    </section>
+
+    <!-- CSS Grid: info aside + form area -->
+    <div class="contact-layout reveal">
+
+      <!-- CONTACT INFO (grid-area: info) -->
+      <aside class="contact-info" aria-labelledby="contact-info-heading">
+        <h2 id="contact-info-heading">Get In Touch</h2>
+        <p>I'm open to freelance work, technical collaborations, and anyone who wants to
+          talk about quantum computing, GATE prep, or building cool things.</p>
+
+        <!-- CSS Grid: label/value rows -->
+        <dl class="contact-details">
+          <div class="contact-row">
+            <dt>Email</dt>
+            <dd>
+              <a href="mailto:kishore@example.com" aria-label="Send email to Kishore">
+                kishore@example.com
+              </a>
+            </dd>
+          </div>
+          <div class="contact-row">
+            <dt>GitHub</dt>
+            <dd>
+              <a href="https://github.com/24A31A04A5" target="_blank"
+                rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">
+                24A31A04A5 ↗
+              </a>
+            </dd>
+          </div>
+          <div class="contact-row">
+            <dt>Location</dt>
+            <dd>India</dd>
+          </div>
+          <div class="contact-row">
+            <dt>Response</dt>
+            <dd>Within 24 hours</dd>
+          </div>
+        </dl>
+
+        <div class="availability-badge" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Currently available</span>
+        </div>
+      </aside>
+
+      <!-- FORM (grid-area: form) — Flexbox column layout -->
+      <div class="contact-form-wrapper">
+        <section aria-labelledby="form-heading">
+          <h2 id="form-heading" class="sr-only">Send a message</h2>
+
+          <div id="form-success" class="form-success" role="alert"
+            aria-live="assertive" hidden>
+            <strong>Message sent!</strong> I'll get back to you within 24 hours.
+          </div>
+
+          <div id="error-summary" class="error-summary" role="alert"
+            aria-live="assertive" aria-labelledby="error-summary-title" hidden>
+            <h3 id="error-summary-title">Please fix the following errors:</h3>
+            <ul id="error-list" aria-label="Form errors"></ul>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate
+            aria-labelledby="form-heading" aria-describedby="form-note">
+
+            <p id="form-note" class="form-note">
+              Fields marked with <span aria-label="required">*</span> are required.
+            </p>
+
+            <!-- Name -->
+            <div class="field-group">
+              <label for="name" class="field-label">
+                Full Name <span aria-hidden="true" class="required-marker">*</span>
+              </label>
+              <input type="text" id="name" name="name" class="field-input"
+                autocomplete="name" required aria-required="true"
+                aria-describedby="name-error" placeholder="Your full name" />
+              <span id="name-error" class="field-error" role="alert"
+                aria-live="polite" hidden></span>
+            </div>
+
+            <!-- Email -->
+            <div class="field-group">
+              <label for="email" class="field-label">
+                Email Address <span aria-hidden="true" class="required-marker">*</span>
+              </label>
+              <input type="email" id="email" name="email" class="field-input"
+                autocomplete="email" required aria-required="true"
+                aria-describedby="email-error email-hint" placeholder="you@example.com" />
+              <span id="email-hint" class="field-hint">We'll never share your email.</span>
+              <span id="email-error" class="field-error" role="alert"
+                aria-live="polite" hidden></span>
+            </div>
+
+            <!-- Subject -->
+            <div class="field-group">
+              <label for="subject" class="field-label">
+                Subject <span aria-hidden="true" class="required-marker">*</span>
+              </label>
+              <select id="subject" name="subject" class="field-input field-select"
+                required aria-required="true" aria-describedby="subject-error">
+                <option value="" disabled selected>Select a subject…</option>
+                <option value="freelance">Freelance / Hire Me</option>
+                <option value="collaboration">Project Collaboration</option>
+                <option value="gate">GATE Prep Discussion</option>
+                <option value="quantum">Quantum / Research</option>
+                <option value="other">Other</option>
+              </select>
+              <span id="subject-error" class="field-error" role="alert"
+                aria-live="polite" hidden></span>
+            </div>
+
+            <!-- Message -->
+            <div class="field-group">
+              <label for="message" class="field-label">
+                Message <span aria-hidden="true" class="required-marker">*</span>
+              </label>
+              <textarea id="message" name="message" class="field-input field-textarea"
+                rows="6" required aria-required="true"
+                aria-describedby="message-error message-hint"
+                placeholder="Tell me about your project or question…" minlength="20"></textarea>
+              <span id="message-hint" class="field-hint">
+                Minimum 20 characters.
+                <span id="char-count" aria-live="polite" aria-atomic="true">0 / 20</span>
+              </span>
+              <span id="message-error" class="field-error" role="alert"
+                aria-live="polite" hidden></span>
+            </div>
+
+            <!-- Submit -->
+            <div class="field-group field-submit">
+              <button type="submit" class="btn btn-primary btn-submit"
+                aria-describedby="submit-status">
+                Send Message
+              </button>
+              <span id="submit-status" class="sr-only" aria-live="polite" aria-atomic="true"></span>
+            </div>
+
+          </form>
+        </section>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-name">Kishore Sai Chintala</p>
+      <nav aria-label="Footer navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-social">
+        <a href="https://github.com/24A31A04A5" target="_blank" rel="noopener noreferrer"
+           aria-label="Kishore's GitHub profile (opens in new tab)">GitHub ↗</a>
+      </div>
+      <p class="footer-copy">
+        <small>© <time datetime="2026">2026</time> Kishore Sai Chintala. Built with semantic HTML5 &amp; advanced CSS3.</small>
+      </p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
